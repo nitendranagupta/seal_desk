@@ -1,0 +1,14 @@
+.venv/
+node_modules/
+dist/
+*.tsbuildinfo
+__pycache__/
+*.pyc
+*.db
+.env
+backend/app/uploads/originals/*
+backend/app/uploads/signatures/*
+backend/app/uploads/signed/*
+!backend/app/uploads/originals/.gitkeep
+!backend/app/uploads/signatures/.gitkeep
+!backend/app/uploads/signed/.gitkeep
